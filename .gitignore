@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and outputs
+mop_data/pdfs/
+mop_data/texts/
+outputs/
+*.csv
